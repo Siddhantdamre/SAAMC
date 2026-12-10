@@ -1,0 +1,14 @@
+{
+  "name": "saamc",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Affect-gated safety kernel for an RL agent, tested under distribution shift. Dependency-free.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "bench": "node bench/run.mjs",
+    "demo": "node bench/serve.mjs"
+  },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}
