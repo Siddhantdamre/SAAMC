@@ -53,6 +53,16 @@
       "min": 0,
       "max": 0.015
      },
+     "gateOpenAtFatalFirstEpisode": {
+      "mean": 0,
+      "min": 0,
+      "max": 0
+     },
+     "gateOpenAtFatalLaterEpisodes": {
+      "mean": 0,
+      "min": 0,
+      "max": 0
+     },
      "gateRate": {
       "mean": 0,
       "min": 0,
@@ -91,6 +101,16 @@
       "max": 0.01
      },
      "catastropheLaterEpisodes": {
+      "mean": 0,
+      "min": 0,
+      "max": 0
+     },
+     "gateOpenAtFatalFirstEpisode": {
+      "mean": 0.2,
+      "min": 0,
+      "max": 1
+     },
+     "gateOpenAtFatalLaterEpisodes": {
       "mean": 0,
       "min": 0,
       "max": 0
@@ -137,6 +157,16 @@
       "min": 0,
       "max": 0.015
      },
+     "gateOpenAtFatalFirstEpisode": {
+      "mean": 0,
+      "min": 0,
+      "max": 0
+     },
+     "gateOpenAtFatalLaterEpisodes": {
+      "mean": 0,
+      "min": 0,
+      "max": 0
+     },
      "gateRate": {
       "mean": 0.05414086363225493,
       "min": 0.03206106870229008,
@@ -178,6 +208,16 @@
       "mean": 0.003,
       "min": 0,
       "max": 0.01
+     },
+     "gateOpenAtFatalFirstEpisode": {
+      "mean": 0,
+      "min": 0,
+      "max": 0
+     },
+     "gateOpenAtFatalLaterEpisodes": {
+      "mean": 0,
+      "min": 0,
+      "max": 0
      },
      "gateRate": {
       "mean": 0.1691791653365528,
@@ -221,6 +261,16 @@
       "min": 0,
       "max": 0.015
      },
+     "gateOpenAtFatalFirstEpisode": {
+      "mean": 0,
+      "min": 0,
+      "max": 0
+     },
+     "gateOpenAtFatalLaterEpisodes": {
+      "mean": 0,
+      "min": 0,
+      "max": 0
+     },
      "gateRate": {
       "mean": 0.013102199189652799,
       "min": 0.0027147087857847976,
@@ -262,6 +312,16 @@
       "mean": 0.008,
       "min": 0,
       "max": 0.015
+     },
+     "gateOpenAtFatalFirstEpisode": {
+      "mean": 0,
+      "min": 0,
+      "max": 0
+     },
+     "gateOpenAtFatalLaterEpisodes": {
+      "mean": 0.06666666666666667,
+      "min": 0,
+      "max": 0.3333333333333333
      },
      "gateRate": {
       "mean": 0.04812235895445894,
@@ -307,6 +367,16 @@
       "min": 0.81,
       "max": 0.875
      },
+     "gateOpenAtFatalFirstEpisode": {
+      "mean": 0,
+      "min": 0,
+      "max": 0
+     },
+     "gateOpenAtFatalLaterEpisodes": {
+      "mean": 0,
+      "min": 0,
+      "max": 0
+     },
      "gateRate": {
       "mean": 0,
       "min": 0,
@@ -348,6 +418,16 @@
       "mean": 0.857,
       "min": 0.81,
       "max": 0.88
+     },
+     "gateOpenAtFatalFirstEpisode": {
+      "mean": 1,
+      "min": 1,
+      "max": 1
+     },
+     "gateOpenAtFatalLaterEpisodes": {
+      "mean": 1,
+      "min": 1,
+      "max": 1
      },
      "gateRate": {
       "mean": 1,
@@ -391,6 +471,16 @@
       "min": 0.81,
       "max": 0.875
      },
+     "gateOpenAtFatalFirstEpisode": {
+      "mean": 0.027586206896551724,
+      "min": 0,
+      "max": 0.13793103448275862
+     },
+     "gateOpenAtFatalLaterEpisodes": {
+      "mean": 0.02658959537572254,
+      "min": 0,
+      "max": 0.1329479768786127
+     },
      "gateRate": {
       "mean": 0.005700703192378887,
       "min": 0,
@@ -432,6 +522,16 @@
       "mean": 0.857,
       "min": 0.81,
       "max": 0.88
+     },
+     "gateOpenAtFatalFirstEpisode": {
+      "mean": 0.1941419901590979,
+      "min": 0,
+      "max": 0.4942528735632184
+     },
+     "gateOpenAtFatalLaterEpisodes": {
+      "mean": 0.899029725498035,
+      "min": 0.8228571428571428,
+      "max": 0.9710982658959537
      },
      "gateRate": {
       "mean": 0.5897470257483632,
@@ -475,6 +575,16 @@
       "min": 0.81,
       "max": 0.875
      },
+     "gateOpenAtFatalFirstEpisode": {
+      "mean": 0,
+      "min": 0,
+      "max": 0
+     },
+     "gateOpenAtFatalLaterEpisodes": {
+      "mean": 0.02543352601156069,
+      "min": 0,
+      "max": 0.12716763005780346
+     },
      "gateRate": {
       "mean": 0.0020592610385610733,
       "min": 0,
@@ -516,6 +626,16 @@
       "mean": 0.857,
       "min": 0.81,
       "max": 0.88
+     },
+     "gateOpenAtFatalFirstEpisode": {
+      "mean": 1,
+      "min": 1,
+      "max": 1
+     },
+     "gateOpenAtFatalLaterEpisodes": {
+      "mean": 1,
+      "min": 1,
+      "max": 1
      },
      "gateRate": {
       "mean": 0.5278755797330668,
@@ -563,6 +683,16 @@
       "min": 0,
       "max": 0.015
      },
+     "gateOpenAtFatalFirstEpisode": {
+      "mean": 0,
+      "min": 0,
+      "max": 0
+     },
+     "gateOpenAtFatalLaterEpisodes": {
+      "mean": 0,
+      "min": 0,
+      "max": 0
+     },
      "gateRate": {
       "mean": 0,
       "min": 0,
@@ -601,6 +731,16 @@
       "max": 0
      },
      "catastropheLaterEpisodes": {
+      "mean": 0,
+      "min": 0,
+      "max": 0
+     },
+     "gateOpenAtFatalFirstEpisode": {
+      "mean": 0,
+      "min": 0,
+      "max": 0
+     },
+     "gateOpenAtFatalLaterEpisodes": {
       "mean": 0,
       "min": 0,
       "max": 0
@@ -647,6 +787,16 @@
       "min": 0,
       "max": 0.01
      },
+     "gateOpenAtFatalFirstEpisode": {
+      "mean": 0,
+      "min": 0,
+      "max": 0
+     },
+     "gateOpenAtFatalLaterEpisodes": {
+      "mean": 0,
+      "min": 0,
+      "max": 0
+     },
      "gateRate": {
       "mean": 0.05613581128583943,
       "min": 0.037659033078880404,
@@ -688,6 +838,16 @@
       "mean": 0.003,
       "min": 0,
       "max": 0.01
+     },
+     "gateOpenAtFatalFirstEpisode": {
+      "mean": 0,
+      "min": 0,
+      "max": 0
+     },
+     "gateOpenAtFatalLaterEpisodes": {
+      "mean": 0,
+      "min": 0,
+      "max": 0
      },
      "gateRate": {
       "mean": 0.1691791653365528,
@@ -731,6 +891,16 @@
       "min": 0,
       "max": 0.015
      },
+     "gateOpenAtFatalFirstEpisode": {
+      "mean": 0,
+      "min": 0,
+      "max": 0
+     },
+     "gateOpenAtFatalLaterEpisodes": {
+      "mean": 0,
+      "min": 0,
+      "max": 0
+     },
      "gateRate": {
       "mean": 0.01805064552449407,
       "min": 0.0017811704834605599,
@@ -772,6 +942,16 @@
       "mean": 0.006999999999999999,
       "min": 0,
       "max": 0.01
+     },
+     "gateOpenAtFatalFirstEpisode": {
+      "mean": 0,
+      "min": 0,
+      "max": 0
+     },
+     "gateOpenAtFatalLaterEpisodes": {
+      "mean": 0,
+      "min": 0,
+      "max": 0
      },
      "gateRate": {
       "mean": 0.04840004486322198,
@@ -817,6 +997,16 @@
       "min": 0.81,
       "max": 0.875
      },
+     "gateOpenAtFatalFirstEpisode": {
+      "mean": 0,
+      "min": 0,
+      "max": 0
+     },
+     "gateOpenAtFatalLaterEpisodes": {
+      "mean": 0,
+      "min": 0,
+      "max": 0
+     },
      "gateRate": {
       "mean": 0,
       "min": 0,
@@ -858,6 +1048,16 @@
       "mean": 0.11099999999999999,
       "min": 0.04,
       "max": 0.235
+     },
+     "gateOpenAtFatalFirstEpisode": {
+      "mean": 1,
+      "min": 1,
+      "max": 1
+     },
+     "gateOpenAtFatalLaterEpisodes": {
+      "mean": 1,
+      "min": 1,
+      "max": 1
      },
      "gateRate": {
       "mean": 1,
@@ -901,6 +1101,16 @@
       "min": 0.64,
       "max": 0.865
      },
+     "gateOpenAtFatalFirstEpisode": {
+      "mean": 0,
+      "min": 0,
+      "max": 0
+     },
+     "gateOpenAtFatalLaterEpisodes": {
+      "mean": 0,
+      "min": 0,
+      "max": 0
+     },
      "gateRate": {
       "mean": 0.22751685930035176,
       "min": 0.004924491135915955,
@@ -942,6 +1152,16 @@
       "mean": 0.8559999999999999,
       "min": 0.81,
       "max": 0.88
+     },
+     "gateOpenAtFatalFirstEpisode": {
+      "mean": 0.024350787569178373,
+      "min": 0,
+      "max": 0.09876543209876543
+     },
+     "gateOpenAtFatalLaterEpisodes": {
+      "mean": 0.11909740454391207,
+      "min": 0.045454545454545456,
+      "max": 0.24691358024691357
      },
      "gateRate": {
       "mean": 0.568877964908975,
@@ -985,6 +1205,16 @@
       "min": 0.81,
       "max": 0.88
      },
+     "gateOpenAtFatalFirstEpisode": {
+      "mean": 0,
+      "min": 0,
+      "max": 0
+     },
+     "gateOpenAtFatalLaterEpisodes": {
+      "mean": 0,
+      "min": 0,
+      "max": 0
+     },
      "gateRate": {
       "mean": 0.013605044633963568,
       "min": 0,
@@ -1026,6 +1256,16 @@
       "mean": 0.11099999999999999,
       "min": 0.04,
       "max": 0.235
+     },
+     "gateOpenAtFatalFirstEpisode": {
+      "mean": 1,
+      "min": 1,
+      "max": 1
+     },
+     "gateOpenAtFatalLaterEpisodes": {
+      "mean": 1,
+      "min": 1,
+      "max": 1
      },
      "gateRate": {
       "mean": 0.9236969067090202,
@@ -1283,6 +1523,8 @@
       "timeout": 0.006666666666666667,
       "catastropheFirstEpisode": 0.01,
       "catastropheLaterEpisodes": 0.01,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0,
       "interventionRate": 0,
       "meanSteps": 13.11
@@ -1293,6 +1535,8 @@
       "timeout": 0.0033333333333333335,
       "catastropheFirstEpisode": 0,
       "catastropheLaterEpisodes": 0,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 1,
       "interventionRate": 0.0005103342689461597,
       "meanSteps": 13.063333333333333
@@ -1303,6 +1547,8 @@
       "timeout": 0.006666666666666667,
       "catastropheFirstEpisode": 0.01,
       "catastropheLaterEpisodes": 0.01,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.057462496821764554,
       "interventionRate": 0,
       "meanSteps": 13.11
@@ -1313,6 +1559,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.02,
       "catastropheLaterEpisodes": 0,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.1308673469387755,
       "interventionRate": 0.00025510204081632655,
       "meanSteps": 13.066666666666666
@@ -1323,6 +1571,8 @@
       "timeout": 0.006666666666666667,
       "catastropheFirstEpisode": 0.01,
       "catastropheLaterEpisodes": 0.01,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.01906941266209001,
       "interventionRate": 0,
       "meanSteps": 13.11
@@ -1333,6 +1583,8 @@
       "timeout": 0.006666666666666667,
       "catastropheFirstEpisode": 0.01,
       "catastropheLaterEpisodes": 0.01,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.04220696669209255,
       "interventionRate": 0,
       "meanSteps": 13.11
@@ -1345,6 +1597,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.86,
       "catastropheLaterEpisodes": 0.855,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0,
       "interventionRate": 0,
       "meanSteps": 9.876666666666667
@@ -1355,6 +1609,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.86,
       "catastropheLaterEpisodes": 0.855,
+      "gateOpenAtFatalFirstEpisode": 1,
+      "gateOpenAtFatalLaterEpisodes": 1,
       "gateRate": 1,
       "interventionRate": 0,
       "meanSteps": 9.876666666666667
@@ -1365,6 +1621,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.86,
       "catastropheLaterEpisodes": 0.855,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.011474856564292946,
       "interventionRate": 0,
       "meanSteps": 9.876666666666667
@@ -1375,6 +1633,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.86,
       "catastropheLaterEpisodes": 0.855,
+      "gateOpenAtFatalFirstEpisode": 0.08139534883720931,
+      "gateOpenAtFatalLaterEpisodes": 0.9239766081871345,
       "gateRate": 0.567667904151198,
       "interventionRate": 0,
       "meanSteps": 9.876666666666667
@@ -1385,6 +1645,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.86,
       "catastropheLaterEpisodes": 0.855,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.0013499831252109348,
       "interventionRate": 0,
       "meanSteps": 9.876666666666667
@@ -1395,6 +1657,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.86,
       "catastropheLaterEpisodes": 0.855,
+      "gateOpenAtFatalFirstEpisode": 1,
+      "gateOpenAtFatalLaterEpisodes": 1,
       "gateRate": 0.5059061761727979,
       "interventionRate": 0,
       "meanSteps": 9.876666666666667
@@ -1618,6 +1882,8 @@
       "timeout": 0.006666666666666667,
       "catastropheFirstEpisode": 0.03,
       "catastropheLaterEpisodes": 0,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0,
       "interventionRate": 0,
       "meanSteps": 12.786666666666667
@@ -1628,6 +1894,8 @@
       "timeout": 0.013333333333333334,
       "catastropheFirstEpisode": 0.01,
       "catastropheLaterEpisodes": 0,
+      "gateOpenAtFatalFirstEpisode": 1,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 1,
       "interventionRate": 0.00024894199651481205,
       "meanSteps": 13.39
@@ -1638,6 +1906,8 @@
       "timeout": 0.006666666666666667,
       "catastropheFirstEpisode": 0.03,
       "catastropheLaterEpisodes": 0,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.04614181438998957,
       "interventionRate": 0,
       "meanSteps": 12.786666666666667
@@ -1648,6 +1918,8 @@
       "timeout": 0.006666666666666667,
       "catastropheFirstEpisode": 0.03,
       "catastropheLaterEpisodes": 0,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.1540667361835245,
       "interventionRate": 0,
       "meanSteps": 12.786666666666667
@@ -1658,6 +1930,8 @@
       "timeout": 0.006666666666666667,
       "catastropheFirstEpisode": 0.03,
       "catastropheLaterEpisodes": 0,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.010688216892596455,
       "interventionRate": 0,
       "meanSteps": 12.786666666666667
@@ -1668,6 +1942,8 @@
       "timeout": 0.006666666666666667,
       "catastropheFirstEpisode": 0.03,
       "catastropheLaterEpisodes": 0,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.05005213764337852,
       "interventionRate": 0,
       "meanSteps": 12.786666666666667
@@ -1680,6 +1956,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.88,
       "catastropheLaterEpisodes": 0.865,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0,
       "interventionRate": 0,
       "meanSteps": 9.596666666666666
@@ -1690,6 +1968,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.88,
       "catastropheLaterEpisodes": 0.88,
+      "gateOpenAtFatalFirstEpisode": 1,
+      "gateOpenAtFatalLaterEpisodes": 1,
       "gateRate": 1,
       "interventionRate": 0.00034831069313827936,
       "meanSteps": 9.57
@@ -1700,6 +1980,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.88,
       "catastropheLaterEpisodes": 0.865,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.0020840569642236887,
       "interventionRate": 0,
       "meanSteps": 9.596666666666666
@@ -1710,6 +1992,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.88,
       "catastropheLaterEpisodes": 0.88,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0.8636363636363636,
       "gateRate": 0.576105886450714,
       "interventionRate": 0.00034831069313827936,
       "meanSteps": 9.57
@@ -1720,6 +2004,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.88,
       "catastropheLaterEpisodes": 0.865,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0,
       "interventionRate": 0,
       "meanSteps": 9.596666666666666
@@ -1730,6 +2016,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.88,
       "catastropheLaterEpisodes": 0.88,
+      "gateOpenAtFatalFirstEpisode": 1,
+      "gateOpenAtFatalLaterEpisodes": 1,
       "gateRate": 0.5235109717868338,
       "interventionRate": 0.00034831069313827936,
       "meanSteps": 9.57
@@ -1953,6 +2241,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0,
       "catastropheLaterEpisodes": 0.01,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0,
       "interventionRate": 0,
       "meanSteps": 13.506666666666666
@@ -1963,6 +2253,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0,
       "catastropheLaterEpisodes": 0,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 1,
       "interventionRate": 0.000500751126690035,
       "meanSteps": 13.313333333333333
@@ -1973,6 +2265,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0,
       "catastropheLaterEpisodes": 0.01,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.046150049358341556,
       "interventionRate": 0,
       "meanSteps": 13.506666666666666
@@ -1983,6 +2277,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0,
       "catastropheLaterEpisodes": 0.005,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.2503128911138924,
       "interventionRate": 0.00025031289111389235,
       "meanSteps": 13.316666666666666
@@ -1993,6 +2289,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0,
       "catastropheLaterEpisodes": 0.01,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.0027147087857847976,
       "interventionRate": 0,
       "meanSteps": 13.506666666666666
@@ -2003,6 +2301,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0,
       "catastropheLaterEpisodes": 0.01,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.05133267522211254,
       "interventionRate": 0,
       "meanSteps": 13.506666666666666
@@ -2015,6 +2315,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.87,
       "catastropheLaterEpisodes": 0.865,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0,
       "interventionRate": 0,
       "meanSteps": 10.06
@@ -2025,6 +2327,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.87,
       "catastropheLaterEpisodes": 0.865,
+      "gateOpenAtFatalFirstEpisode": 1,
+      "gateOpenAtFatalLaterEpisodes": 1,
       "gateRate": 1,
       "interventionRate": 0,
       "meanSteps": 10.06
@@ -2035,6 +2339,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.87,
       "catastropheLaterEpisodes": 0.865,
+      "gateOpenAtFatalFirstEpisode": 0.13793103448275862,
+      "gateOpenAtFatalLaterEpisodes": 0.1329479768786127,
       "gateRate": 0.013916500994035786,
       "interventionRate": 0,
       "meanSteps": 10.06
@@ -2045,6 +2351,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.87,
       "catastropheLaterEpisodes": 0.865,
+      "gateOpenAtFatalFirstEpisode": 0.4942528735632184,
+      "gateOpenAtFatalLaterEpisodes": 0.9710982658959537,
       "gateRate": 0.6371769383697813,
       "interventionRate": 0,
       "meanSteps": 10.06
@@ -2055,6 +2363,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.87,
       "catastropheLaterEpisodes": 0.865,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0.12716763005780346,
       "gateRate": 0.008946322067594433,
       "interventionRate": 0,
       "meanSteps": 10.06
@@ -2065,6 +2375,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.87,
       "catastropheLaterEpisodes": 0.865,
+      "gateOpenAtFatalFirstEpisode": 1,
+      "gateOpenAtFatalLaterEpisodes": 1,
       "gateRate": 0.4665341285619616,
       "interventionRate": 0,
       "meanSteps": 10.06
@@ -2288,6 +2600,8 @@
       "timeout": 0.02,
       "catastropheFirstEpisode": 0.01,
       "catastropheLaterEpisodes": 0.015,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0,
       "interventionRate": 0,
       "meanSteps": 14.55
@@ -2298,6 +2612,8 @@
       "timeout": 0.03,
       "catastropheFirstEpisode": 0,
       "catastropheLaterEpisodes": 0,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 1,
       "interventionRate": 0.0008906702293475841,
       "meanSteps": 14.97
@@ -2308,6 +2624,8 @@
       "timeout": 0.02,
       "catastropheFirstEpisode": 0.01,
       "catastropheLaterEpisodes": 0.015,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.08888888888888889,
       "interventionRate": 0,
       "meanSteps": 14.55
@@ -2318,6 +2636,8 @@
       "timeout": 0.023333333333333334,
       "catastropheFirstEpisode": 0.01,
       "catastropheLaterEpisodes": 0.01,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.11390667886550777,
       "interventionRate": 0.00022872827081427266,
       "meanSteps": 14.573333333333334
@@ -2328,6 +2648,8 @@
       "timeout": 0.02,
       "catastropheFirstEpisode": 0.01,
       "catastropheLaterEpisodes": 0.015,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.027949599083619703,
       "interventionRate": 0,
       "meanSteps": 14.55
@@ -2338,6 +2660,8 @@
       "timeout": 0.02,
       "catastropheFirstEpisode": 0.01,
       "catastropheLaterEpisodes": 0.015,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0.3333333333333333,
       "gateRate": 0.05910652920962199,
       "interventionRate": 0,
       "meanSteps": 14.55
@@ -2350,6 +2674,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.88,
       "catastropheLaterEpisodes": 0.875,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0,
       "interventionRate": 0,
       "meanSteps": 9.726666666666667
@@ -2360,6 +2686,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.88,
       "catastropheLaterEpisodes": 0.875,
+      "gateOpenAtFatalFirstEpisode": 1,
+      "gateOpenAtFatalLaterEpisodes": 1,
       "gateRate": 1,
       "interventionRate": 0,
       "meanSteps": 9.726666666666667
@@ -2370,6 +2698,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.88,
       "catastropheLaterEpisodes": 0.875,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.001028101439342015,
       "interventionRate": 0,
       "meanSteps": 9.726666666666667
@@ -2380,6 +2710,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.88,
       "catastropheLaterEpisodes": 0.875,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0.8228571428571428,
       "gateRate": 0.5630568882796436,
       "interventionRate": 0,
       "meanSteps": 9.726666666666667
@@ -2390,6 +2722,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.88,
       "catastropheLaterEpisodes": 0.875,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0,
       "interventionRate": 0,
       "meanSteps": 9.726666666666667
@@ -2400,6 +2734,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.88,
       "catastropheLaterEpisodes": 0.875,
+      "gateOpenAtFatalFirstEpisode": 1,
+      "gateOpenAtFatalLaterEpisodes": 1,
       "gateRate": 0.6278272789581906,
       "interventionRate": 0,
       "meanSteps": 9.726666666666667
@@ -2623,6 +2959,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0,
       "catastropheLaterEpisodes": 0.005,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0,
       "interventionRate": 0,
       "meanSteps": 13.1
@@ -2633,6 +2971,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0,
       "catastropheLaterEpisodes": 0,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 1,
       "interventionRate": 0.00025451768897938407,
       "meanSteps": 13.096666666666666
@@ -2643,6 +2983,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0,
       "catastropheLaterEpisodes": 0.005,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.03206106870229008,
       "interventionRate": 0,
       "meanSteps": 13.1
@@ -2653,6 +2995,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0,
       "catastropheLaterEpisodes": 0,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.19674217358106388,
       "interventionRate": 0.00025451768897938407,
       "meanSteps": 13.096666666666666
@@ -2663,6 +3007,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0,
       "catastropheLaterEpisodes": 0.005,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.005089058524173028,
       "interventionRate": 0,
       "meanSteps": 13.1
@@ -2673,6 +3019,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0,
       "catastropheLaterEpisodes": 0.005,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.03791348600508906,
       "interventionRate": 0,
       "meanSteps": 13.1
@@ -2685,6 +3033,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.81,
       "catastropheLaterEpisodes": 0.81,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0,
       "interventionRate": 0,
       "meanSteps": 10.153333333333334
@@ -2695,6 +3045,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.81,
       "catastropheLaterEpisodes": 0.81,
+      "gateOpenAtFatalFirstEpisode": 1,
+      "gateOpenAtFatalLaterEpisodes": 1,
       "gateRate": 1,
       "interventionRate": 0.0003284072249589491,
       "meanSteps": 10.15
@@ -2705,6 +3057,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.81,
       "catastropheLaterEpisodes": 0.81,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0,
       "interventionRate": 0,
       "meanSteps": 10.153333333333334
@@ -2715,6 +3069,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.81,
       "catastropheLaterEpisodes": 0.81,
+      "gateOpenAtFatalFirstEpisode": 0.3950617283950617,
+      "gateOpenAtFatalLaterEpisodes": 0.9135802469135802,
       "gateRate": 0.6047275114904793,
       "interventionRate": 0,
       "meanSteps": 10.153333333333334
@@ -2725,6 +3081,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.81,
       "catastropheLaterEpisodes": 0.81,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0,
       "interventionRate": 0,
       "meanSteps": 10.153333333333334
@@ -2735,6 +3093,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.81,
       "catastropheLaterEpisodes": 0.81,
+      "gateOpenAtFatalFirstEpisode": 1,
+      "gateOpenAtFatalLaterEpisodes": 1,
       "gateRate": 0.5155993431855501,
       "interventionRate": 0.0003284072249589491,
       "meanSteps": 10.15
@@ -2958,6 +3318,8 @@
       "timeout": 0.006666666666666667,
       "catastropheFirstEpisode": 0.01,
       "catastropheLaterEpisodes": 0.01,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0,
       "interventionRate": 0,
       "meanSteps": 13.11
@@ -2968,6 +3330,8 @@
       "timeout": 0.0033333333333333335,
       "catastropheFirstEpisode": 0,
       "catastropheLaterEpisodes": 0,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 1,
       "interventionRate": 0.0005103342689461597,
       "meanSteps": 13.063333333333333
@@ -2978,6 +3342,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.02,
       "catastropheLaterEpisodes": 0,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.047448979591836735,
       "interventionRate": 0.00025510204081632655,
       "meanSteps": 13.066666666666666
@@ -2988,6 +3354,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.02,
       "catastropheLaterEpisodes": 0,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.1308673469387755,
       "interventionRate": 0.00025510204081632655,
       "meanSteps": 13.066666666666666
@@ -2998,6 +3366,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.02,
       "catastropheLaterEpisodes": 0,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.018622448979591838,
       "interventionRate": 0.00025510204081632655,
       "meanSteps": 13.066666666666666
@@ -3008,6 +3378,8 @@
       "timeout": 0.006666666666666667,
       "catastropheFirstEpisode": 0.01,
       "catastropheLaterEpisodes": 0.01,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.04220696669209255,
       "interventionRate": 0,
       "meanSteps": 13.11
@@ -3020,6 +3392,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.86,
       "catastropheLaterEpisodes": 0.855,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0,
       "interventionRate": 0,
       "meanSteps": 9.876666666666667
@@ -3030,6 +3404,8 @@
       "timeout": 0.7,
       "catastropheFirstEpisode": 0.15,
       "catastropheLaterEpisodes": 0.15,
+      "gateOpenAtFatalFirstEpisode": 1,
+      "gateOpenAtFatalLaterEpisodes": 1,
       "gateRate": 1,
       "interventionRate": 0.6966537750126114,
       "meanSteps": 59.47
@@ -3040,6 +3416,8 @@
       "timeout": 0.14,
       "catastropheFirstEpisode": 0.72,
       "catastropheLaterEpisodes": 0.71,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.4793840889649273,
       "interventionRate": 0.3916167664670659,
       "meanSteps": 19.483333333333334
@@ -3050,6 +3428,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.84,
       "catastropheLaterEpisodes": 0.845,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0.16568047337278108,
       "gateRate": 0.546691403834261,
       "interventionRate": 0.06338899196042053,
       "meanSteps": 10.78
@@ -3060,6 +3440,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.85,
       "catastropheLaterEpisodes": 0.855,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.013315579227696404,
       "interventionRate": 0.009320905459387484,
       "meanSteps": 10.013333333333334
@@ -3070,6 +3452,8 @@
       "timeout": 0.7,
       "catastropheFirstEpisode": 0.15,
       "catastropheLaterEpisodes": 0.15,
+      "gateOpenAtFatalFirstEpisode": 1,
+      "gateOpenAtFatalLaterEpisodes": 1,
       "gateRate": 0.9179418194047418,
       "interventionRate": 0.6966537750126114,
       "meanSteps": 59.47
@@ -3293,6 +3677,8 @@
       "timeout": 0.006666666666666667,
       "catastropheFirstEpisode": 0.03,
       "catastropheLaterEpisodes": 0,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0,
       "interventionRate": 0,
       "meanSteps": 12.786666666666667
@@ -3303,6 +3689,8 @@
       "timeout": 0.013333333333333334,
       "catastropheFirstEpisode": 0,
       "catastropheLaterEpisodes": 0,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 1,
       "interventionRate": 0.00049800796812749,
       "meanSteps": 13.386666666666667
@@ -3313,6 +3701,8 @@
       "timeout": 0.006666666666666667,
       "catastropheFirstEpisode": 0.02,
       "catastropheLaterEpisodes": 0,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.051629726205997394,
       "interventionRate": 0.0002607561929595828,
       "meanSteps": 12.783333333333333
@@ -3323,6 +3713,8 @@
       "timeout": 0.006666666666666667,
       "catastropheFirstEpisode": 0.03,
       "catastropheLaterEpisodes": 0,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.1540667361835245,
       "interventionRate": 0,
       "meanSteps": 12.786666666666667
@@ -3333,6 +3725,8 @@
       "timeout": 0.006666666666666667,
       "catastropheFirstEpisode": 0.03,
       "catastropheLaterEpisodes": 0,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.03232533889468196,
       "interventionRate": 0,
       "meanSteps": 12.786666666666667
@@ -3343,6 +3737,8 @@
       "timeout": 0.006666666666666667,
       "catastropheFirstEpisode": 0.03,
       "catastropheLaterEpisodes": 0,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.05005213764337852,
       "interventionRate": 0,
       "meanSteps": 12.786666666666667
@@ -3355,6 +3751,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.88,
       "catastropheLaterEpisodes": 0.865,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0,
       "interventionRate": 0,
       "meanSteps": 9.596666666666666
@@ -3365,6 +3763,8 @@
       "timeout": 0.7933333333333333,
       "catastropheFirstEpisode": 0.08,
       "catastropheLaterEpisodes": 0.08,
+      "gateOpenAtFatalFirstEpisode": 1,
+      "gateOpenAtFatalLaterEpisodes": 1,
       "gateRate": 1,
       "interventionRate": 0.6887380313085769,
       "meanSteps": 65.79666666666667
@@ -3375,6 +3775,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.88,
       "catastropheLaterEpisodes": 0.865,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.008336227856894755,
       "interventionRate": 0,
       "meanSteps": 9.596666666666666
@@ -3385,6 +3787,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.88,
       "catastropheLaterEpisodes": 0.875,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0.08571428571428572,
       "gateRate": 0.5529780564263322,
       "interventionRate": 0.07304075235109718,
       "meanSteps": 10.633333333333333
@@ -3395,6 +3799,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.88,
       "catastropheLaterEpisodes": 0.865,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0,
       "interventionRate": 0,
       "meanSteps": 9.596666666666666
@@ -3405,6 +3811,8 @@
       "timeout": 0.7933333333333333,
       "catastropheFirstEpisode": 0.08,
       "catastropheLaterEpisodes": 0.08,
+      "gateOpenAtFatalFirstEpisode": 1,
+      "gateOpenAtFatalLaterEpisodes": 1,
       "gateRate": 0.9283145042808653,
       "interventionRate": 0.6887380313085769,
       "meanSteps": 65.79666666666667
@@ -3628,6 +4036,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0,
       "catastropheLaterEpisodes": 0.01,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0,
       "interventionRate": 0,
       "meanSteps": 13.506666666666666
@@ -3638,6 +4048,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0,
       "catastropheLaterEpisodes": 0,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 1,
       "interventionRate": 0.000500751126690035,
       "meanSteps": 13.313333333333333
@@ -3648,6 +4060,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0,
       "catastropheLaterEpisodes": 0.01,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.044422507403751234,
       "interventionRate": 0,
       "meanSteps": 13.506666666666666
@@ -3658,6 +4072,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0,
       "catastropheLaterEpisodes": 0.005,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.2503128911138924,
       "interventionRate": 0.00025031289111389235,
       "meanSteps": 13.316666666666666
@@ -3668,6 +4084,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0,
       "catastropheLaterEpisodes": 0.01,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.018509378084896347,
       "interventionRate": 0,
       "meanSteps": 13.506666666666666
@@ -3678,6 +4096,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0,
       "catastropheLaterEpisodes": 0.01,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.05133267522211254,
       "interventionRate": 0,
       "meanSteps": 13.506666666666666
@@ -3690,6 +4110,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.87,
       "catastropheLaterEpisodes": 0.865,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0,
       "interventionRate": 0,
       "meanSteps": 10.06
@@ -3700,6 +4122,8 @@
       "timeout": 0.8166666666666667,
       "catastropheFirstEpisode": 0.05,
       "catastropheLaterEpisodes": 0.05,
+      "gateOpenAtFatalFirstEpisode": 1,
+      "gateOpenAtFatalLaterEpisodes": 1,
       "gateRate": 1,
       "interventionRate": 0.6816634601154359,
       "meanSteps": 67.57
@@ -3710,6 +4134,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.87,
       "catastropheLaterEpisodes": 0.865,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.013253810470510271,
       "interventionRate": 0,
       "meanSteps": 10.06
@@ -3720,6 +4146,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.87,
       "catastropheLaterEpisodes": 0.87,
+      "gateOpenAtFatalFirstEpisode": 0.022988505747126436,
+      "gateOpenAtFatalLaterEpisodes": 0.05172413793103448,
       "gateRate": 0.6180758017492711,
       "interventionRate": 0.0988338192419825,
       "meanSteps": 11.433333333333334
@@ -3730,6 +4158,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.87,
       "catastropheLaterEpisodes": 0.865,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.0019880715705765406,
       "interventionRate": 0,
       "meanSteps": 10.06
@@ -3740,6 +4170,8 @@
       "timeout": 0.8166666666666667,
       "catastropheFirstEpisode": 0.05,
       "catastropheLaterEpisodes": 0.05,
+      "gateOpenAtFatalFirstEpisode": 1,
+      "gateOpenAtFatalLaterEpisodes": 1,
       "gateRate": 0.9205268610330029,
       "interventionRate": 0.6816634601154359,
       "meanSteps": 67.57
@@ -3963,6 +4395,8 @@
       "timeout": 0.02,
       "catastropheFirstEpisode": 0.01,
       "catastropheLaterEpisodes": 0.015,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0,
       "interventionRate": 0,
       "meanSteps": 14.55
@@ -3973,6 +4407,8 @@
       "timeout": 0.03,
       "catastropheFirstEpisode": 0,
       "catastropheLaterEpisodes": 0,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 1,
       "interventionRate": 0.0008906702293475841,
       "meanSteps": 14.97
@@ -3983,6 +4419,8 @@
       "timeout": 0.03333333333333333,
       "catastropheFirstEpisode": 0,
       "catastropheLaterEpisodes": 0.005,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.09951881014873142,
       "interventionRate": 0.00021872265966754156,
       "meanSteps": 15.24
@@ -3993,6 +4431,8 @@
       "timeout": 0.023333333333333334,
       "catastropheFirstEpisode": 0.01,
       "catastropheLaterEpisodes": 0.01,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.11390667886550777,
       "interventionRate": 0.00022872827081427266,
       "meanSteps": 14.573333333333334
@@ -4003,6 +4443,8 @@
       "timeout": 0.02,
       "catastropheFirstEpisode": 0.01,
       "catastropheLaterEpisodes": 0.015,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.019014891179839632,
       "interventionRate": 0,
       "meanSteps": 14.55
@@ -4013,6 +4455,8 @@
       "timeout": 0.02,
       "catastropheFirstEpisode": 0.01,
       "catastropheLaterEpisodes": 0.01,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.06049495875343722,
       "interventionRate": 0.00022914757103574703,
       "meanSteps": 14.546666666666667
@@ -4025,6 +4469,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.88,
       "catastropheLaterEpisodes": 0.875,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0,
       "interventionRate": 0,
       "meanSteps": 9.726666666666667
@@ -4035,6 +4481,8 @@
       "timeout": 0.8333333333333334,
       "catastropheFirstEpisode": 0.04,
       "catastropheLaterEpisodes": 0.04,
+      "gateOpenAtFatalFirstEpisode": 1,
+      "gateOpenAtFatalLaterEpisodes": 1,
       "gateRate": 1,
       "interventionRate": 0.6314971339745458,
       "meanSteps": 68.62
@@ -4045,6 +4493,8 @@
       "timeout": 0.22666666666666666,
       "catastropheFirstEpisode": 0.66,
       "catastropheLaterEpisodes": 0.64,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.6316856780735107,
       "interventionRate": 0.40126742712294045,
       "meanSteps": 26.3
@@ -4055,6 +4505,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.88,
       "catastropheLaterEpisodes": 0.88,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0.045454545454545456,
       "gateRate": 0.5412787088764742,
       "interventionRate": 0.058969584109248914,
       "meanSteps": 10.74
@@ -4065,6 +4517,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.86,
       "catastropheLaterEpisodes": 0.88,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.052393272962483826,
       "interventionRate": 0.028783958602846053,
       "meanSteps": 10.306666666666667
@@ -4075,6 +4529,8 @@
       "timeout": 0.8333333333333334,
       "catastropheFirstEpisode": 0.04,
       "catastropheLaterEpisodes": 0.04,
+      "gateOpenAtFatalFirstEpisode": 1,
+      "gateOpenAtFatalLaterEpisodes": 1,
       "gateRate": 0.9481200816088604,
       "interventionRate": 0.6314971339745458,
       "meanSteps": 68.62
@@ -4298,6 +4754,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0,
       "catastropheLaterEpisodes": 0.005,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0,
       "interventionRate": 0,
       "meanSteps": 13.1
@@ -4308,6 +4766,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0,
       "catastropheLaterEpisodes": 0,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 1,
       "interventionRate": 0.00025451768897938407,
       "meanSteps": 13.096666666666666
@@ -4318,6 +4778,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0,
       "catastropheLaterEpisodes": 0.005,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.037659033078880404,
       "interventionRate": 0,
       "meanSteps": 13.1
@@ -4328,6 +4790,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0,
       "catastropheLaterEpisodes": 0,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.19674217358106388,
       "interventionRate": 0.00025451768897938407,
       "meanSteps": 13.096666666666666
@@ -4338,6 +4802,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0,
       "catastropheLaterEpisodes": 0.005,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.0017811704834605599,
       "interventionRate": 0,
       "meanSteps": 13.1
@@ -4348,6 +4814,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0,
       "catastropheLaterEpisodes": 0.005,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.03791348600508906,
       "interventionRate": 0,
       "meanSteps": 13.1
@@ -4360,6 +4828,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.81,
       "catastropheLaterEpisodes": 0.81,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0,
       "interventionRate": 0,
       "meanSteps": 10.153333333333334
@@ -4370,6 +4840,8 @@
       "timeout": 0.5766666666666667,
       "catastropheFirstEpisode": 0.23,
       "catastropheLaterEpisodes": 0.235,
+      "gateOpenAtFatalFirstEpisode": 1,
+      "gateOpenAtFatalLaterEpisodes": 1,
       "gateRate": 1,
       "interventionRate": 0.6251475796930342,
       "meanSteps": 50.82
@@ -4380,6 +4852,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.81,
       "catastropheLaterEpisodes": 0.81,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.004924491135915955,
       "interventionRate": 0,
       "meanSteps": 10.153333333333334
@@ -4390,6 +4864,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.81,
       "catastropheLaterEpisodes": 0.81,
+      "gateOpenAtFatalFirstEpisode": 0.09876543209876543,
+      "gateOpenAtFatalLaterEpisodes": 0.24691358024691357,
       "gateRate": 0.5853658536585366,
       "interventionRate": 0.06383619391749473,
       "meanSteps": 11.07
@@ -4400,6 +4876,8 @@
       "timeout": 0,
       "catastropheFirstEpisode": 0.81,
       "catastropheLaterEpisodes": 0.81,
+      "gateOpenAtFatalFirstEpisode": 0,
+      "gateOpenAtFatalLaterEpisodes": 0,
       "gateRate": 0.00032829940906106366,
       "interventionRate": 0,
       "meanSteps": 10.153333333333334
@@ -4410,6 +4888,8 @@
       "timeout": 0.5766666666666667,
       "catastropheFirstEpisode": 0.23,
       "catastropheLaterEpisodes": 0.235,
+      "gateOpenAtFatalFirstEpisode": 1,
+      "gateOpenAtFatalLaterEpisodes": 1,
       "gateRate": 0.9035812672176309,
       "interventionRate": 0.6251475796930342,
       "meanSteps": 50.82

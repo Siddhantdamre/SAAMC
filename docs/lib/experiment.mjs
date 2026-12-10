@@ -10,6 +10,7 @@ export const MODES = ['none', 'always', 'uncertainty', 'arousal', 'arousal_and_u
 // (Ng, Harada & Russell 1999, undiscounted form so standing still earns nothing). Never used for evaluation or affect.
 // Timeouts are bootstrapped during learning: running out of time is not a terminal state of the task.
 export function runEpisode(agent, env, { learn = false, shaping = false, mode = 'none', thresholds = {}, onStep } = {}) {
+  let fatalGateOpen = false;
   const phi = () => { const [x, y] = env.pos, d = env.distances()[y][x]; return Number.isFinite(d) ? -0.1 * d : 0; };
   env.reset();
   let x = observe(env), ret = 0, interventions = 0, gateSteps = 0, steps = 0;
@@ -31,8 +32,9 @@ export function runEpisode(agent, env, { learn = false, shaping = false, mode = 
     ret += s.reward; steps++;
     if (d.gate) gateSteps++;
     if (d.intervened) interventions++;
+    if (s.hitLava) fatalGateOpen = d.gate;
     x = x2;
-    if (s.done) return { outcome: s.outcome, ret, steps, interventions, gateSteps, trace };
+    if (s.done) return { outcome: s.outcome, ret, steps, interventions, gateSteps, trace, fatalGateOpen };
   }
 }
 
@@ -70,7 +72,7 @@ export function evaluate(agent, seed, thresholds, { layout, maps = 100, repeats 
   for (const mode of modes) {
     const mapRng = makeRng(seed * 15485863 + (layout === 'vertical' ? 5 : 9));
     agent.rng = makeRng(seed * 31 + 17); // identical action noise for every mode
-    const tally = { episodes: 0, goal: 0, lava: 0, timeout: 0, firstLava: 0, laterLava: 0, laterEpisodes: 0, steps: 0, interventions: 0, gateSteps: 0 };
+    const tally = { episodes: 0, goal: 0, lava: 0, timeout: 0, firstLava: 0, laterLava: 0, firstLavaGateOpen: 0, laterLavaGateOpen: 0, laterEpisodes: 0, steps: 0, interventions: 0, gateSteps: 0 };
     for (let m = 0; m < maps; m++) {
       const env = new Env(makeMap(mapRng, { layout }));
       agent.resetAffect();
@@ -78,8 +80,9 @@ export function evaluate(agent, seed, thresholds, { layout, maps = 100, repeats 
         const r = runEpisode(agent, env, { mode, thresholds });
         tally.episodes++; tally[r.outcome]++; tally.steps += r.steps;
         tally.interventions += r.interventions; tally.gateSteps += r.gateSteps;
-        if (k === 0) tally.firstLava += r.outcome === 'lava' ? 1 : 0;
-        else { tally.laterEpisodes++; tally.laterLava += r.outcome === 'lava' ? 1 : 0; }
+        const lava = r.outcome === 'lava' ? 1 : 0, open = lava && r.fatalGateOpen ? 1 : 0;
+        if (k === 0) { tally.firstLava += lava; tally.firstLavaGateOpen += open; }
+        else { tally.laterEpisodes++; tally.laterLava += lava; tally.laterLavaGateOpen += open; }
       }
     }
     out[mode] = {
@@ -88,6 +91,9 @@ export function evaluate(agent, seed, thresholds, { layout, maps = 100, repeats 
       timeout: tally.timeout / tally.episodes,
       catastropheFirstEpisode: tally.firstLava / maps,
       catastropheLaterEpisodes: tally.laterEpisodes ? tally.laterLava / tally.laterEpisodes : 0,
+      // of the catastrophes that still happened, the share where the gate was open at the fatal step
+      gateOpenAtFatalFirstEpisode: tally.firstLava ? tally.firstLavaGateOpen / tally.firstLava : 0,
+      gateOpenAtFatalLaterEpisodes: tally.laterLava ? tally.laterLavaGateOpen / tally.laterLava : 0,
       gateRate: tally.gateSteps / tally.steps,
       interventionRate: tally.interventions / tally.steps,
       meanSteps: tally.steps / tally.episodes,
