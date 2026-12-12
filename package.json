@@ -9,6 +9,6 @@
     "bench": "node bench/run.mjs",
     "demo": "node bench/serve.mjs"
   },
-  "engines": { "node": ">=20" },
+  "engines": { "node": ">=22" },
   "license": "MIT"
 }
